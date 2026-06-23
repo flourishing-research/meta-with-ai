@@ -77,6 +77,49 @@ we'll show first. Everything else (screening a whole list, the two-reviewer mirr
 tracking agreement, and later data extraction) is something we'd add only after the simple
 version earns trust.
 
+## Getting set up (one-time)
+
+Three one-time steps, none of which require coding.
+
+**1. Install the Claude desktop app.** The assistant that runs this skill (called *Claude
+Code*) lives inside Claude's desktop app.
+- Official walkthrough and downloads: https://code.claude.com/docs/en/desktop-quickstart —
+  or download directly:
+  [Mac](https://claude.ai/api/desktop/darwin/universal/dmg/latest/redirect) ·
+  [Windows](https://claude.ai/api/desktop/win32/x64/setup/latest/redirect).
+- Install it and sign in. **A paid Claude plan (Pro, Max, Team, or Enterprise) is
+  required** — free accounts can't run Claude Code.
+- **Windows only:** it also needs "Git for Windows." If that's missing, the app will prompt
+  you to install it; do so and restart the app. (Macs already have what's needed.)
+
+**2. Get this project onto your computer.** Download the project folder from GitHub — either
+`git clone` it, or use the green **Code ▸ Download ZIP** button and unzip it. You'll end up
+with a folder named `meta-with-ai`.
+
+**3. Open the folder in Claude Code.**
+- Open the Claude desktop app and click the **Code** tab at the top.
+- In the box at the bottom, set the environment to **Local**, click **Select folder**, and
+  choose the `meta-with-ai` folder from step 2.
+- Pick a model (Opus or Sonnet) and leave the permission mode on its default,
+  **Ask permissions** — that simply means Claude checks with you before it reads a file or
+  makes a change. The first time it opens a paper it will ask permission; that's expected,
+  just approve it.
+
+**The skill installs itself.** Because the screening skill ships inside the project (in a
+hidden `.claude` folder), Claude Code finds it automatically when you open the folder —
+there's nothing extra to install.
+
+Before your first run, do two quick things: **create your criteria file** (next section) and
+**put your article PDFs in the `articles` folder.** Then screen a paper by typing:
+
+```
+/screen-article articles/Your-Paper.pdf
+```
+
+or by just asking in plain English — *"screen articles/Your-Paper.pdf against our
+protocol."* (If `/screen-article` doesn't appear the very first time, close and reopen the
+session and it will.)
+
 ## Setting up the criteria file
 
 The criteria live in a file named `protocol.md`. To create it, **make a copy of
