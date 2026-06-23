@@ -1,0 +1,35 @@
+# macOS / OS cruft
+.DS_Store
+.AppleDouble
+.LSOverride
+Thumbs.db
+desktop.ini
+
+# Editors / IDEs
+.vscode/
+.idea/
+*.swp
+*~
+
+# Environments & secrets
+.env
+.env.*
+.venv/
+venv/
+*.key
+
+# Python (in case scripts get added later)
+__pycache__/
+*.py[cod]
+
+# Screening run outputs (results live outside the skills, and aren't source)
+runs/
+results/
+*.log
+
+# Article PDFs — uncomment if you do NOT want copyrighted full texts in git history.
+# Keeping them out of git is common for systematic reviews (copyright + repo size).
+articles/*.pdf
+
+# Your real screening criteria — kept private. Only protocol-template.md is committed.
+protocol.md
